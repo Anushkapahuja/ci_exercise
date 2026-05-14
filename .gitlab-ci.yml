@@ -2,6 +2,7 @@ stages:
   - test
 
 doall:
+  image: ubuntu:latest
   stage: test
   script:
     - gcc -o hello ./src/hello.c
