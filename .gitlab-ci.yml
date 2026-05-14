@@ -3,4 +3,6 @@ stages:
 
 doall:
   stage: test
-  script: gcc -o hello ./src/hello.c && ./hello
+  script:
+    - gcc -o hello ./src/hello.c
+    - ./hello
